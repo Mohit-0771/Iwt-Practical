@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Chronicle — Responsive News Portal</title>
+  <style>
+    /* Base & Relative Unit Setup (1rem = 16px default) */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 100%;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+
+    /* Header using Viewport & Relative Units */
+    header {
+      background-color: #0f172a;
+      color: #ffffff;
+      padding: 1.25rem 4vw;
+      border-bottom: 0.25rem solid #dc2626;
+    }
+
+    .brand {
+      font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .tagline {
+      font-family: system-ui, sans-serif;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-top: 0.25em;
+    }
+
+    /* Navigation Bar (Stacked on Mobile) */
+    nav {
+      background-color: #1e293b;
+      padding: 0.75rem 4vw;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-family: system-ui, sans-serif;
+    }
+
+    nav a {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #f87171;
+    }
+
+    /* Main Container using % and vw */
+    .container {
+      width: 92%;
+      max-width: 75rem;
+      margin: 1.5rem auto;
+    }
+
+    /* Featured Hero Section using Viewport Height (vh) */
+    .hero {
+      min-height: 32vh;
+      background: linear-gradient(to right, #1e293b, #334155);
+      color: #ffffff;
+      padding: 2rem 5vw;
+      border-radius: 0.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .category {
+      display: inline-block;
+      background-color: #dc2626;
+      color: #ffffff;
+      font-family: system-ui, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 0.25rem;
+      margin-bottom: 0.75rem;
+      width: fit-content;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.4rem, 3vw, 2.25rem);
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      font-family: system-ui, sans-serif;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+      max-width: 60ch;
+    }
+
+    /* Mobile-First Layout: Single Column (< 600px) */
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.5rem;
+      padding: 1.25rem;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-family: system-ui, sans-serif;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    .sidebar {
+      background-color: #f1f5f9;
+      border-left: 0.25rem solid #0f172a;
+      padding: 1.25rem;
+      border-radius: 0.25rem;
+    }
+
+    .sidebar h3 {
+      font-family: system-ui, sans-serif;
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      font-family: system-ui, sans-serif;
+      font-size: 0.9rem;
+    }
+
+    .sidebar li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #cbd5e1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 4vw;
+      margin-top: 2rem;
+      background-color: #0f172a;
+      color: #94a3b8;
+      font-family: system-ui, sans-serif;
+      font-size: 0.85rem;
+    }
+
+    /* Breakpoint 1: Tablet View (600px and above) -> 2-Column Articles */
+    @media (min-width: 600px) {
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .sidebar {
+        grid-column: span 2;
+      }
+    }
+
+    /* Breakpoint 2: Desktop View (992px and above) -> 3-Column Layout + Sidebar */
+    @media (min-width: 992px) {
+      .news-grid {
+        grid-template-columns: 2fr 2fr 1.25fr;
+      }
+
+      .sidebar {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">THE DAILY CHRONICLE</div>
+    <div class="tagline">Global Perspectives &bull; Real-Time Reporting</div>
+  </header>
+
+  <nav>
+    <a href="#">World</a>
+    <a href="#">Technology</a>
+    <a href="#">Business</a>
+    <a href="#">Science</a>
+    <a href="#">Sports</a>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <span class="category">Breaking News</span>
+      <h1>Next-Generation Clean Energy Grid Powers Major Metropolitan Regions</h1>
+      <p>Engineers unveil a high-capacity storage network capable of balancing renewable solar and wind supply across peak evening demand hours.</p>
+    </section>
+
+    <section class="news-grid">
+      <article class="card">
+        <span class="category">Technology</span>
+        <h2>Quantum Processors Reach New Error-Correction Milestone</h2>
+        <p>Researchers demonstrate logical qubits maintaining stability ten times longer than previous benchmarks in commercial lab trials.</p>
+      </article>
+
+      <article class="card">
+        <span class="category">Business</span>
+        <h2>Global Supply Chains Shift Toward Regional Manufacturing Hubs</h2>
+        <p>New trade analytics indicate a steady rise in localized assembly plants to reduce transit delays and carbon footprints.</p>
+      </article>
+
+      <aside class="sidebar">
+        <h3>Trending Headlines</h3>
+        <ul>
+          <li>1. Central Banks Outline Digital Currency Standards</li>
+          <li>2. Deep-Sea Expedition Maps Uncharted Pacific Ridge</li>
+          <li>3. Urban Planners Expand Car-Free Transit Corridors</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 The Daily Chronicle. Responsive Web Design Practical.
+  </footer>
+
+</body>
+</html>

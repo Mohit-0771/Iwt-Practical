@@ -1,0 +1,10 @@
+Experiment No.: 8
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- A college course webpage should provide clear information about the institution and its courses. A meaningful page title and suitable headings help visitors understand the purpose of the page.
+- Meta tags provide information about a webpage to browsers and search engines. The character set declaration helps the browser display text correctly, while the viewport meta tag supports mobile-friendly display.
+- A favicon is a small icon associated with a website. Clear page structure, relevant descriptions, and meaningful headings are basic practices that help users and search engines understand the content.

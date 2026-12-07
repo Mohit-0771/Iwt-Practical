@@ -1,0 +1,10 @@
+Experiment No.: 12
+Aim: Create a student profile webpage demonstrating element , class, ID, attribute, and combined selectors along with specificity, and inheritance
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- CSS selectors are patterns used to select HTML elements for styling. Different selectors make it possible to apply styles to all elements of a type or to selected groups and individual elements.
+- An element selector targets a tag, a class selector targets elements with a class name, and an ID selector targets one element with a particular ID. Attribute and combined selectors provide more specific ways to select elements.
+- Specificity determines which CSS rule is applied when multiple rules target the same element. Inheritance allows some properties, such as text color and font family, to pass from a parent element to its children.

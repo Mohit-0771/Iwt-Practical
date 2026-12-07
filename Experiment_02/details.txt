@@ -1,0 +1,10 @@
+Experiment No.: 2
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- A personal profile webpage gives visitors a short introduction about a student. It can include personal information, academic details, interests, and useful links in a simple and organized format.
+- HTML headings are used to create a clear content hierarchy, while paragraphs are used for normal text. Formatting tags such as bold, italic, underline, and mark help highlight important information.
+- Hyperlinks make navigation easier. Internal links move to another section of the same page, while external links open useful websites and learning resources.

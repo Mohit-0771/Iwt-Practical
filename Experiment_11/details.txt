@@ -1,0 +1,10 @@
+Experiment No.: 11
+Aim: Create a webpage and style it using inline, internal, and externa\CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- CSS is used to control the appearance and layout of an HTML webpage. It can change text size, font style, spacing, borders, and other visual properties.
+- Inline CSS is written directly inside an HTML element, internal CSS is placed inside a style element in the document head, and external CSS is stored in a separate stylesheet.
+- CSS selectors identify the HTML elements that should receive a style. Using suitable units and readable typography helps create a consistent and user-friendly design.

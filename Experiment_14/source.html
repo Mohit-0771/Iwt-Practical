@@ -1,0 +1,151 @@
+<!-- Experiment 14: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing. -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cafe Menu</title>
+<style>{
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+background: #f0fdf4; /* Soft mint background */
+margin: 0;
+}
+header {
+background: #15803d; /* Deep emerald green */
+color: white;
+text-align: center;
+padding: 20px;
+}
+.food-menu {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: stretch;
+flex-wrap: wrap;
+gap: 20px;
+padding: 30px;
+}
+.food-card {
+display: flex;
+flex-direction: column;
+flex: 1 1 220px;
+max-width: 300px;
+background: white;
+border: 1px solid #bbf7d0;
+border-radius: 10px;
+overflow: hidden;
+}
+.food-card img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+}
+.food-info {
+display: flex;
+flex-direction: column;
+gap: 10px;
+padding: 15px;
+flex-grow: 1;
+}
+.food-bottom {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: auto;
+}
+.price {
+color: #15803d;
+font-weight: bold;
+}
+button {
+background: #15803d;
+color: white;
+border: none;
+padding: 8px 14px;
+border-radius: 4px;
+cursor: pointer;
+}
+button:hover {
+background: #166534; /* Darker green on hover */
+}
+@media (max-width: 500px) {
+.food-menu {
+flex-direction: column;
+align-items: center;
+}
+.food-card {
+width: 100%;
+}
+}
+</style>
+</head>
+<body>
+  <section>
+    <h2>Brief Details</h2>
+    <p>CSS Flexbox is a layout method used to arrange items in a row or column. It is useful for creating menus and product catalogues that adjust to different screen sizes.</p>
+    <p>The display: flex property makes an element a flex container. Properties such as justify-content and align-items control alignment, while gap controls the spacing between items.</p>
+    <p>The flex-wrap property allows items to move onto another line when there is not enough space. This helps create a flexible layout without fixed positioning.</p>
+  </section>
+
+<header>
+<h1>The Green Leaf Cafe</h1>
+<p>Artisanal Coffee, Brunch & Sweet Treats!</p>
+</header>
+<h2 style="text-align:center; color: #14532d;">Our Cafe Menu</h2>
+<div class="food-menu">
+<!-- Avocado Toast -->
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=600"
+alt="Avocado Toast">
+<div class="food-info">
+<h3>Avocado Toast</h3>
+<p>Sourdough bread topped with smashed avocado, cherry tomatoes, and herbs.</p>
+<div class="food-bottom">
+<span class="price">₹229</span>
+<button>Order</button>
+</div>
+</div>
+</div>
+<!-- Iced Caramel Latte -->
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+alt="Iced Caramel Latte">
+<div class="food-info">
+<h3>Iced Caramel Latte</h3>
+<p>Chilled espresso poured over milk, ice, and rich caramel drizzle.</p>
+<div class="food-bottom">
+<span class="price">₹179</span>
+<button>Order</button>
+</div>
+</div>
+</div>
+<!-- Blueberry Pancakes -->
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600"
+alt="Blueberry Pancakes">
+<div class="food-info">
+<h3>Blueberry Pancakes</h3>
+<p>Fluffy pancake stack served with fresh blueberries and maple syrup.</p>
+<div class="food-bottom">
+<span class="price">₹249</span>
+<button>Order</button>
+</div>
+</div>
+</div>
+<!-- Chocolate Brownie -->
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600"
+alt="Chocolate Brownie">
+<div class="food-info">
+<h3>Chocolate Brownie</h3>
+<p>Warm fudgy dark chocolate brownie topped with roasted walnuts.</p>
+<div class="food-bottom">
+<span class="price">₹159</span>
+<button>Order</button>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

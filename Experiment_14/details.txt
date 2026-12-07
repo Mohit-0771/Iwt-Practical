@@ -1,0 +1,10 @@
+Experiment No.: 14
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- CSS Flexbox is a layout method used to arrange items in a row or column. It is useful for creating menus and product catalogues that adjust to different screen sizes.
+- The display: flex property makes an element a flex container. Properties such as justify-content and align-items control alignment, while gap controls the spacing between items.
+- The flex-wrap property allows items to move onto another line when there is not enough space. This helps create a flexible layout without fixed positioning.

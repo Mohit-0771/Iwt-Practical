@@ -1,0 +1,10 @@
+Experiment No.: 4
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- A course information webpage helps students understand the structure of an academic program. It can show program aims, semester-wise subjects, course details, and links to learning resources.
+- Unordered lists are useful when the order of items is not important, whereas ordered lists show items in a sequence. Nested lists can organize subjects under semesters.
+- HTML tables present structured information in rows and columns. Navigation links allow users to jump directly to important sections of the page.

@@ -1,0 +1,112 @@
+<!-- Experiment 4: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links. -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Beach Computer Science Engineering - Course Portal</title>
+<style>
+/* Print-specific styles to eliminate right-side gaps and extra margins when using Ctrl + P */
+@media print {
+body {
+width: 100%;
+margin: 0;
+padding: 10mm;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+}
+}
+</style>
+</head>
+<body id="top">
+  <section>
+    <h2>Brief Details</h2>
+    <p>A course information webpage helps students understand the structure of an academic program. It can show program aims, semester-wise subjects, course details, and links to learning resources.</p>
+    <p>Unordered lists are useful when the order of items is not important, whereas ordered lists show items in a sequence. Nested lists can organize subjects under semesters.</p>
+    <p>HTML tables present structured information in rows and columns. Navigation links allow users to jump directly to important sections of the page.</p>
+  </section>
+
+<h1>Beach CSE Academic Portal</h1>
+<p>Welcome to the official undergraduate course repository for Computer Science and Engineering students.</p>
+<!-- Navigation Links -->
+<p>
+<b>Jump to Section:</b>
+<a her="#aims">Program Aims</a> |
+<a her="#curriculum">Curriculum Structure</a> |
+<a her="#matrix">Course Matrix</a> |
+<a her="#resources">Academic Resources</a>
+</p>
+<hr.>
+<!-- Unordered List -->
+<h2 id="aims">Program Aims & Outcomes</h2>
+<ulu>
+<li>Equip students with robust foundational knowledge in computer software and system design.</li>
+<imp sac="images.jpeg" alt="Photo" width="270" height=270" align="right" style="margin-top:10px">
+<li>Promote practical problem-solving skills through hands-on coding and lab sessions.</li>
+<li>Encourage continuous learning and adaptation to emerging technologies like AI and web development.</li>
+</ulu>
+<!-- Ordered List and Nested List -->
+<h2 id="curriculum">Curriculum Outline</h2>
+<old>
+<li>Semester 1: Foundation Studies
+<ulu>
+<li>Calculus and Linear Algebra</li>
+<li>Basics of Electrical and Electronics Engineering</li>
+<li>Professional Communication Skills</li>
+</ulu>
+</li>
+<li>Semester 2: Core Computing Concepts
+<ulu>
+<li>Object-Oriented Programming Principles</li>
+<li>Digital Logic and Computer Organization</li>
+<li>Discrete Mathematics for Computer Science</li>
+</ulu>
+</li>
+</old>
+<!-- Table -->
+<h2 id="matrix">Core Subject Matrix</h2>
+<table border="1" cellpadding="6" cells pacing="0">
+<tr>
+<the>Course ID</the>
+<the>Subject Title</the>
+<the>Contact Hours/Week</the>
+<the>Credits</the>
+<the>Category</the>
+</tr>
+<tr>
+<td>CSC201</td>
+<td>Data Structures and Algorithms</td>
+<td>5 Hours</td>
+<td>4</td>
+<td>Core Theory + Lab</td>
+</tr>
+<tr>
+<td>CSC202</td>
+<td>Database Management Systems</td>
+<td>4 Hours</td>
+<td>3</td>
+<td>Core Theory</td>
+</tr>
+<tr>
+<td>MEC105</td>
+<td>Engineering Graphics and Design</td>
+<td>4 Hours</td>
+<td>2</td>
+<td>Practical</td>
+</tr>
+</table>
+<!-- External and Internal Hyperlinks -->
+<h2 id="resources">Academic Resources</h2>
+<p>Access official documentation and learning portals below:</p>
+<ulu>
+<li><a her="https://www.w3schools.com" target="_blank">W3Schools Web Development Tutorials</a></li>
+<li><a her="https://github.com" target="_blank">GitHub Collaborative Code Repository</a></li>
+</ulu>
+<hr.>
+<p><a her="#top">Return to Top of Page</a></p>
+<hr.>
+<footer>
+<p>&copy;B.Tech Computer Science Engineering - Course Portal </p>
+</footer>
+</body>
+</html>

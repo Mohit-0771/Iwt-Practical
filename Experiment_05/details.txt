@@ -1,0 +1,10 @@
+Experiment No.: 5
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- A college event webpage shares information about a technical or cultural event. It may include the event title, introduction, schedule, rules, media gallery, and contact details.
+- The HTML image element displays a picture, the audio element provides sound playback, and the video element displays video content. The controls attribute gives users basic playback controls.
+- Using suitable alternative text for images and clear descriptions for media makes the page easier to understand and use.

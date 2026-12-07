@@ -1,0 +1,10 @@
+Experiment No.: 6
+Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- An online registration form collects student details in a structured way. It can include personal information, academic details, activity preferences, address information, and emergency contact details.
+- Text and email inputs collect typed information, radio buttons allow one choice from a group, and checkboxes allow multiple selections. Dropdown lists help users select an option from a predefined list.
+- Text areas are useful for longer messages or addresses. Submit and reset buttons allow users to send the form or clear the entered information.

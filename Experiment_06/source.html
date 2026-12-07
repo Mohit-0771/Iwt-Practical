@@ -1,0 +1,259 @@
+<!-- Experiment 6: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons. -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Comprehensive Student Registration Portal - Lab 11-12</title>
+</head>
+<body>
+  <section>
+    <h2>Brief Details</h2>
+    <p>An online registration form collects student details in a structured way. It can include personal information, academic details, activity preferences, address information, and emergency contact details.</p>
+    <p>Text and email inputs collect typed information, radio buttons allow one choice from a group, and checkboxes allow multiple selections. Dropdown lists help users select an option from a predefined list.</p>
+    <p>Text areas are useful for longer messages or addresses. Submit and reset buttons allow users to send the form or clear the entered information.</p>
+  </section>
+
+<center>
+<h1>University Online Registration Portal</h1>
+<p>Complete all the sections below to register your student profile.</p>
+</center>
+<hr>
+<form>
+<!-- Table used to keep Personal Information and Academic Details Side-by-Side -->
+<table align="center" width="90%" border="0" cellpadding="10">
+<tr>
+<!-- Left Column: Personal Information -->
+<td valign="top" width="50%">
+<h2>Personal Information
+</h2>
+<label>First Name:</label><br>
+<input type="text" name="firstname" size="35" placeholder="Enter first name" required><br><br>
+<label>Last Name:</label><br>
+<input type="text" name="lastname" size="35" placeholder="Enter last name" required><br><br>
+<label>Date of Birth:</label><br>
+<input type="date" name="dob"><br><br>
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other<br><br>
+<label>Email Address:</label><br>
+<input type="email" name="email" size="35" placeholder="name@college.edu" required><br><br>
+<label>Phone Number:</label><br>
+<input type="tel" name="phone" size="35" placeholder="10-digit mobile number"><br><br>
+</td>
+<!-- Right Column: Academic Details -->
+<td valign="top" width="50%">
+<h2>2. Academic Details</h2>
+<label>Student Roll Number / ID:</label><br>
+<input type="text" name="rollno" size="30" placeholder="e.g., CS2026001"><br><br>
+<label>Select Department:</label><br>
+<select name="department">
+<option value="">-- Choose Department --</option>
+<option value="cse">Computer Science & Engineering</option>
+<option value="ece">Electronics & Communication Engineering</option>
+<option value="mech">Mechanical Engineering</option>
+<option value="civil">Civil Engineering</option>
+<option value="ee">Electrical Engineering</option>
+</select><br><br>
+<label>Current Year of Study:</label><br>
+<input type="radio" name="year" value="1"> 1st Year
+<input type="radio" name="year" value="2"> 2nd Year
+<input type="radio" name="year" value="3"> 3rd Year
+<input type="radio" name="year" value="4"> 4th Year<br><br>
+<label>Current Semester:</label><br>
+<select name="semester">
+<option value="sem1">Semester 1</option>
+<option value="sem2">Semester 2</option>
+<option value="sem3">Semester 3</option>
+<option value="sem4">Semester 4</option>
+<option value="sem5">Semester 5</option>
+<option value="sem6">Semester 6</option>
+<option value="sem7">Semester 7</option>
+<option value="sem8">Semester 8</option>
+</select><br><br>
+<label>Faculty Advisor Name:</label><br>
+<input type="text" name="advisor" size="30" placeholder="Enter advisor name"><br><br>
+<label>Previous Semester GPA:</label><br>
+<input type="text" name="gpa" size="30" placeholder="e.g., 8.5 GPA">
+</td>
+</tr>
+</table>
+<hr>
+<!-- Table used to keep Preferences & Activities and Emergency Contact Details Side-by-Side -->
+<table align="center" width="90%" border="0" cellpadding="10">
+<tr>
+<!-- Left Column: Section 3 -->
+<td valign="top" width="50%">
+<h2>3. Preferences & Activities</h2>
+<label>Extracurricular Clubs of Interest:</label><br>
+<input type="checkbox" name="club_coding" value="coding"> Coding & Hackathon Club<br>
+<input type="checkbox" name="club_robotics" value="robotics"> Robotics & Automation Club<br>
+<input type="checkbox" name="club_cultural" value="cultural"> Cultural & Dance Society<br>
+<input type="checkbox" name="club_sports" value="sports"> University Sports Team<br><br>
+<label>Hostel Accommodation Required?</label><br>
+<input type="radio" name="hostel" value="yes"> Yes
+<input type="radio" name="hostel" value="no"> No<br><br>
+<label>Residential Address:</label><br>
+<textarea name="address" rows="4" cols="40" placeholder="Enter your full street address, city, state, and pin code..."></textarea><br><br>
+<label>Additional Comments / Special Requests:</label><br>
+<textarea name="comments" rows="3" cols="40" placeholder="Mention any medical conditions or special notes..."></textarea>
+</td>
+<!-- Right Column: Section 4 -->
+<td valign="top" width="50%">
+<h2>4. Emergency Contact Details</h2>
+<label>Contact Person Name:</label><br>
+<input type="text" name="emergency_name" size="35" placeholder="Enter full name" required><br><br>
+<label>Relationship to Student:</label><br>
+<select name="emergency_relation" required>
+<option value="">-- Select Relationship --</option>
+<option value="parent">Parent / Guardian</option>
+<option value="sibling">Sibling</option>
+<option value="relative">Relative</option>
+<option value="other">Other</option>
+</select><br><br>
+<label>Primary Phone Number:</label><br>
+<input type="tel" name="emergency_phone1" size="35" placeholder="10-digit mobile number" required><br><br>
+<label>Alternate Phone Number:</label><br>
+<input type="tel" name="emergency_phone2" size="35" placeholder="10-digit mobile number"><br><br>
+<label>Emergency Contact Email:</label><br>
+<input type="email" name="emergency_email" size="35" placeholder="contact@example.com"><br><br>
+<label>Address (If different from student):</label><br>
+<textarea name="emergency_address" rows="3" cols="40" placeholder="Enter contact person address..."></textarea>
+</td>
+</tr>
+</table>
+<br>
+<!-- Submission Section -->
+<div align="center">
+<input type="checkbox" name="terms" required> I hereby declare that the information provided above is accurate and true to the best of my knowledge.<br><br>
+<input type="submit" value="Submit Registration">
+&nbsp;&nbsp;&nbsp;
+<input type="reset" value="Clear Form">
+</div>
+</form>
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Comprehensive Student Registration Portal - Lab 11-12</title>
+</head>
+<body>
+<center>
+<h1>University Online Registration Portal</h1>
+<p>Complete all the sections below to register your student profile.</p>
+</center>
+<hr>
+<form>
+<!-- Table used to keep Personal Information and Academic Details Side-by-Side -->
+<table align="center" width="90%" border="0" cellpadding="10">
+<tr>
+<!-- Left Column: Personal Information -->
+<td valign="top" width="50%">
+<h2>Personal Information
+</h2>
+<label>First Name:</label><br>
+<input type="text" name="firstname" size="35" placeholder="Enter first name" required><br><br>
+<label>Last Name:</label><br>
+<input type="text" name="lastname" size="35" placeholder="Enter last name" required><br><br>
+<label>Date of Birth:</label><br>
+<input type="date" name="dob"><br><br>
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other<br><br>
+<label>Email Address:</label><br>
+<input type="email" name="email" size="35" placeholder="name@college.edu" required><br><br>
+<label>Phone Number:</label><br>
+<input type="tel" name="phone" size="35" placeholder="10-digit mobile number"><br><br>
+</td>
+<!-- Right Column: Academic Details -->
+<td valign="top" width="50%">
+<h2>2. Academic Details</h2>
+<label>Student Roll Number / ID:</label><br>
+<input type="text" name="rollno" size="30" placeholder="e.g., CS2026001"><br><br>
+<label>Select Department:</label><br>
+<select name="department">
+<option value="">-- Choose Department --</option>
+<option value="cse">Computer Science & Engineering</option>
+<option value="ece">Electronics & Communication Engineering</option>
+<option value="mech">Mechanical Engineering</option>
+<option value="civil">Civil Engineering</option>
+<option value="ee">Electrical Engineering</option>
+</select><br><br>
+<label>Current Year of Study:</label><br>
+<input type="radio" name="year" value="1"> 1st Year
+<input type="radio" name="year" value="2"> 2nd Year
+<input type="radio" name="year" value="3"> 3rd Year
+<input type="radio" name="year" value="4"> 4th Year<br><br>
+<label>Current Semester:</label><br>
+<select name="semester">
+<option value="sem1">Semester 1</option>
+<option value="sem2">Semester 2</option>
+<option value="sem3">Semester 3</option>
+<option value="sem4">Semester 4</option>
+<option value="sem5">Semester 5</option>
+<option value="sem6">Semester 6</option>
+<option value="sem7">Semester 7</option>
+<option value="sem8">Semester 8</option>
+</select><br><br>
+<label>Faculty Advisor Name:</label><br>
+<input type="text" name="advisor" size="30" placeholder="Enter advisor name"><br><br>
+<label>Previous Semester GPA:</label><br>
+<input type="text" name="gpa" size="30" placeholder="e.g., 8.5 GPA">
+</td>
+</tr>
+</table>
+<hr>
+<!-- Table used to keep Preferences & Activities and Emergency Contact Details Side-by-Side -->
+<table align="center" width="90%" border="0" cellpadding="10">
+<tr>
+<!-- Left Column: Section 3 -->
+<td valign="top" width="50%">
+<h2>3. Preferences & Activities</h2>
+<label>Extracurricular Clubs of Interest:</label><br>
+<input type="checkbox" name="club_coding" value="coding"> Coding & Hackathon Club<br>
+<input type="checkbox" name="club_robotics" value="robotics"> Robotics & Automation Club<br>
+<input type="checkbox" name="club_cultural" value="cultural"> Cultural & Dance Society<br>
+<input type="checkbox" name="club_sports" value="sports"> University Sports Team<br><br>
+<label>Hostel Accommodation Required?</label><br>
+<input type="radio" name="hostel" value="yes"> Yes
+<input type="radio" name="hostel" value="no"> No<br><br>
+<label>Residential Address:</label><br>
+<textarea name="address" rows="4" cols="40" placeholder="Enter your full street address, city, state, and pin code..."></textarea><br><br>
+<label>Additional Comments / Special Requests:</label><br>
+<textarea name="comments" rows="3" cols="40" placeholder="Mention any medical conditions or special notes..."></textarea>
+</td>
+<!-- Right Column: Section 4 -->
+<td valign="top" width="50%">
+<h2>4. Emergency Contact Details</h2>
+<label>Contact Person Name:</label><br>
+<input type="text" name="emergency_name" size="35" placeholder="Enter full name" required><br><br>
+<label>Relationship to Student:</label><br>
+<select name="emergency_relation" required>
+<option value="">-- Select Relationship --</option>
+<option value="parent">Parent / Guardian</option>
+<option value="sibling">Sibling</option>
+<option value="relative">Relative</option>
+<option value="other">Other</option>
+</select><br><br>
+<label>Primary Phone Number:</label><br>
+<input type="tel" name="emergency_phone1" size="35" placeholder="10-digit mobile number" required><br><br>
+<label>Alternate Phone Number:</label><br>
+<input type="tel" name="emergency_phone2" size="35" placeholder="10-digit mobile number"><br><br>
+<label>Emergency Contact Email:</label><br>
+<input type="email" name="emergency_email" size="35" placeholder="contact@example.com"><br><br>
+<label>Address (If different from student):</label><br>
+<textarea name="emergency_address" rows="3" cols="40" placeholder="Enter contact person address..."></textarea>
+</td>
+</tr>
+</table>
+<br>
+<!-- Submission Section -->
+<div align="center">
+<input type="checkbox" name="terms" required> I hereby declare that the information provided above is accurate and true to the best of my knowledge.<br><br>
+<input type="submit" value="Submit Registration">
+&nbsp;&nbsp;&nbsp;
+<input type="reset" value="Clear Form">
+</div>
+</form>
+</body>
+</html>

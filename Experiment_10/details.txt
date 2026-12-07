@@ -1,0 +1,10 @@
+Experiment No.: 10
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- Accessibility means designing webpages so that people with different needs can use them. A good webpage should have a clear structure and controls that are understandable and easy to operate.
+- Semantic elements help assistive technologies understand the page. Labels describe form fields, and alternative text explains the purpose of meaningful images when they cannot be seen.
+- Keyboard-friendly navigation allows users to move through links and form controls without a mouse. Good contrast, clear focus indicators, and descriptive button text also improve accessibility.

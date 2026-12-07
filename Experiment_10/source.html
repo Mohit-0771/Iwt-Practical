@@ -1,0 +1,183 @@
+<!-- Experiment 10: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Innova University - Fully Accessible Student Portal (Labs 19-20)</title>
+</head>
+<body>
+  <section>
+    <h2>Brief Details</h2>
+    <p>Accessibility means designing webpages so that people with different needs can use them. A good webpage should have a clear structure and controls that are understandable and easy to operate.</p>
+    <p>Semantic elements help assistive technologies understand the page. Labels describe form fields, and alternative text explains the purpose of meaningful images when they cannot be seen.</p>
+    <p>Keyboard-friendly navigation allows users to move through links and form controls without a mouse. Good contrast, clear focus indicators, and descriptive button text also improve accessibility.</p>
+  </section>
+
+<!-- Semantic Header Element -->
+<header>
+<h1 align="center">Chitkara University Inclusive Student Portal</h1>
+<p align="center">Engineered with semantic elements, full keyboard accessibility, meaningful labels, and inclusive features for all visitors.</p>
+</header>
+<hr>
+<!-- Keyboard-Friendly Navigation Menu with Access Keys -->
+<nav aria-label="Main Navigation">
+<p align="center">
+<a href="#semantic-section" accesskey="1">Semantic Structure
+</a> |
+<a href="#alt-media" accesskey="2">2. Image Alternatives</a> |
+<a href="#accessible-form" accesskey="3">3. Accessible Form Controls</a> |
+<a href="#accessibility-help" accesskey="4">4. Accessibility Support</a>
+</p>
+</nav>
+<hr>
+<!-- Main Content Area -->
+<main>
+<!-- Section 1: Semantic HTML Elements -->
+<section id="semantic-section">
+<h2>Semantic HTML Elements & Structure
+</h2>
+<article>
+<p>This portal strictly utilizes modern <strong>semantic HTML5 elements</strong> such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>. This structure allows screen readers and assistive technologies to parse document hierarchy seamlessly.</p>
+</article>
+</section>
+<hr>
+<!-- Section 2: Alternative Text for Images -->
+<section id="alt-media">
+<h2>2. Alternative Text for Images & Visuals</h2>
+<p>To ensure visually impaired visitors understand graphical elements, every image includes descriptive alternative text (`alt`):</p>
+<table width="100%" border="0" cellpadding="10">
+<tr>
+<!-- Left Aligned Image -->
+<td align="left" valign="top" width="15%">
+<img src="WhatsApp Image 2026-10-16 at 03.00.07.jpeg" alt="Front entrance building of Innova University featuring accessible ramps and students walking during daytime" width="210" height="200">
+<p><em>Figure 1: Main University Accessible Campus Block (Left)</em></p>
+</td>
+<!-- Right Aligned Image -->
+<td align="right" valign="top" width="15%">
+<img src="library.jpeg" alt="Inside view of modern university digital library equipped with screen readers and modern technology" width="210" height="200">
+<p><em>Figure 2: Digital Accessible Library Center (Right)</em></p>
+</td>
+</tr>
+</table>
+</section>
+<hr>
+<!-- Section 3: Accessible Form Controls & Meaningful Labels -->
+<section id="accessible-form">
+<h2>3. Accessible Form Controls & Meaningful Labels</h2>
+<form>
+<!-- Meaningful Label connected to Input -->
+<label for="fullname">Full Name (Required):</label><br>
+<input type="text" id="fullname" name="fullname" size="45" placeholder="Enter your full name" required aria-required="true"><br><br>
+<label for="email">Institutional Email Address:</label><br>
+<input type="email" id="email" name="email" size="45" placeholder="student@innova.edu" required aria-required="true"><br><br>
+<label for="accessibility_issue">Select Accessibility Feedback Category:</label><br>
+<select id="accessibility_issue" name="accessibility_issue" required aria-required="true">
+<option value="">-- Choose Category --</option>
+<option value="screen_reader">Screen Reader Compatibility</option>
+<option value="keyboard_nav">Keyboard-Friendly Navigation</option>
+<option value="high_contrast">Visual Contrast & Font Scaling</option>
+<option value="other">General Accessibility Query</option>
+</select><br><br>
+<label for="feedback_comments">Detailed Accessibility Feedback Message:</label><br>
+<textarea id="feedback_comments" name="feedback_comments" rows="2" cols="30" placeholder="Type your feedback regarding accessibility features here..."></textarea><br><br>
+<!-- Accessible Checkbox with Label -->
+<input type="checkbox" id="assistive_tech_check" name="assistive_tech_check" value="yes">
+<label for="assistive_tech_check">I regularly use a screen reader or assistive keyboard navigation device.</label><br><br>
+<!-- Accessible Form Buttons -->
+<input type="submit" value="Submit Accessible Form">
+&nbsp;&nbsp;&nbsp;
+<input type="reset" value="Reset Form Fields">
+</form>
+</section>
+</main>
+<br>
+<hr>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Innova University - Fully Accessible Student Portal (Labs 19-20)</title>
+</head>
+<body>
+<!-- Semantic Header Element -->
+<header>
+<h1 align="center">Chitkara University Inclusive Student Portal</h1>
+<p align="center">Engineered with semantic elements, full keyboard accessibility, meaningful labels, and inclusive features for all visitors.</p>
+</header>
+<hr>
+<!-- Keyboard-Friendly Navigation Menu with Access Keys -->
+<nav aria-label="Main Navigation">
+<p align="center">
+<a href="#semantic-section" accesskey="1">Semantic Structure
+</a> |
+<a href="#alt-media" accesskey="2">2. Image Alternatives</a> |
+<a href="#accessible-form" accesskey="3">3. Accessible Form Controls</a> |
+<a href="#accessibility-help" accesskey="4">4. Accessibility Support</a>
+</p>
+</nav>
+<hr>
+<!-- Main Content Area -->
+<main>
+<!-- Section 1: Semantic HTML Elements -->
+<section id="semantic-section">
+<h2>Semantic HTML Elements & Structure
+</h2>
+<article>
+<p>This portal strictly utilizes modern <strong>semantic HTML5 elements</strong> such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>. This structure allows screen readers and assistive technologies to parse document hierarchy seamlessly.</p>
+</article>
+</section>
+<hr>
+<!-- Section 2: Alternative Text for Images -->
+<section id="alt-media">
+<h2>2. Alternative Text for Images & Visuals</h2>
+<p>To ensure visually impaired visitors understand graphical elements, every image includes descriptive alternative text (`alt`):</p>
+<table width="100%" border="0" cellpadding="10">
+<tr>
+<!-- Left Aligned Image -->
+<td align="left" valign="top" width="15%">
+<img src="WhatsApp Image 2026-10-16 at 03.00.07.jpeg" alt="Front entrance building of Innova University featuring accessible ramps and students walking during daytime" width="210" height="200">
+<p><em>Figure 1: Main University Accessible Campus Block (Left)</em></p>
+</td>
+<!-- Right Aligned Image -->
+<td align="right" valign="top" width="15%">
+<img src="library.jpeg" alt="Inside view of modern university digital library equipped with screen readers and modern technology" width="210" height="200">
+<p><em>Figure 2: Digital Accessible Library Center (Right)</em></p>
+</td>
+</tr>
+</table>
+</section>
+<hr>
+<!-- Section 3: Accessible Form Controls & Meaningful Labels -->
+<section id="accessible-form">
+<h2>3. Accessible Form Controls & Meaningful Labels</h2>
+<form>
+<!-- Meaningful Label connected to Input -->
+<label for="fullname">Full Name (Required):</label><br>
+<input type="text" id="fullname" name="fullname" size="45" placeholder="Enter your full name" required aria-required="true"><br><br>
+<label for="email">Institutional Email Address:</label><br>
+<input type="email" id="email" name="email" size="45" placeholder="student@innova.edu" required aria-required="true"><br><br>
+<label for="accessibility_issue">Select Accessibility Feedback Category:</label><br>
+<select id="accessibility_issue" name="accessibility_issue" required aria-required="true">
+<option value="">-- Choose Category --</option>
+<option value="screen_reader">Screen Reader Compatibility</option>
+<option value="keyboard_nav">Keyboard-Friendly Navigation</option>
+<option value="high_contrast">Visual Contrast & Font Scaling</option>
+<option value="other">General Accessibility Query</option>
+</select><br><br>
+<label for="feedback_comments">Detailed Accessibility Feedback Message:</label><br>
+<textarea id="feedback_comments" name="feedback_comments" rows="2" cols="30" placeholder="Type your feedback regarding accessibility features here..."></textarea><br><br>
+<!-- Accessible Checkbox with Label -->
+<input type="checkbox" id="assistive_tech_check" name="assistive_tech_check" value="yes">
+<label for="assistive_tech_check">I regularly use a screen reader or assistive keyboard navigation device.</label><br><br>
+<!-- Accessible Form Buttons -->
+<input type="submit" value="Submit Accessible Form">
+&nbsp;&nbsp;&nbsp;
+<input type="reset" value="Reset Form Fields">
+</form>
+</section>
+</main>
+<br>
+<hr>
+</body>
+</html>

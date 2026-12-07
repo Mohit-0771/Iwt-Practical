@@ -1,0 +1,10 @@
+Experiment No.: 7
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, mi length, daylength, email, and other appropriate attributes.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- HTML5 form validation helps ensure that users enter information in the expected format before submitting a form. It reduces common input mistakes and makes the registration process more reliable.
+- The required attribute makes a field compulsory, while type=email checks the general email format. The min and max attributes can restrict numeric or date values.
+- The minlength, maxlength, and pattern attributes can control the length or format of text. These browser checks improve data entry, although a real website should also validate information on its server.

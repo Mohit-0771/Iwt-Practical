@@ -1,0 +1,9 @@
+Experiment No.: 3
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- A department webpage provides visitors with information about an academic department. It can describe the department, list courses, announce events, and provide contact information.
+- Semantic HTML elements give meaning to different parts of a webpage. The header contains introductory content, nav provides navigation links, section groups related information, article contains independent content, aside provides additional information, and footer contains closing details.

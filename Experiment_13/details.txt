@@ -1,0 +1,10 @@
+Experiment No.: 13
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- The CSS box model describes how the size of an element is calculated. Each element consists of content, padding, border, and margin.
+- Padding creates space between the content and border, while margin creates space outside the border. Borders help define the visible edges of a card or section.
+- The box-sizing property controls how width and height are calculated. Using box-sizing: border-box makes the declared dimensions include padding and border, which can make layouts easier to manage.

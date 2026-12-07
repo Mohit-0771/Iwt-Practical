@@ -1,0 +1,10 @@
+Experiment No.: 15
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Source file: source.html
+How to run: Open source.html in a web browser.
+
+Brief Details:
+- A responsive webpage adjusts its layout to fit different devices, including mobile phones, tablets, and desktop computers. This improves readability and makes the website easier to use on different screen sizes.
+- Viewport units are based on the visible browser area, while relative units such as percentages and rem can help elements resize naturally. Flexible widths are often more useful than fixed widths.
+- Media queries apply CSS rules when the screen meets a chosen condition, such as a maximum width. Breakpoints help the page change its layout when the available space becomes smaller or larger.
